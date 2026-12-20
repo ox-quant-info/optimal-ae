@@ -1,0 +1,1303 @@
+{
+  "871b89ba0452": {
+    "algorithm": "hae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "candidate_id": "871b89ba0452"
+  },
+  "16f324b190bb": {
+    "algorithm": "hae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "candidate_id": "16f324b190bb"
+  },
+  "60046f08061d": {
+    "algorithm": "hae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "candidate_id": "60046f08061d"
+  },
+  "c446f4c78f88": {
+    "algorithm": "hae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "candidate_id": "c446f4c78f88"
+  },
+  "b2f6becf6770": {
+    "algorithm": "hae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "candidate_id": "b2f6becf6770"
+  },
+  "267e8450e996": {
+    "algorithm": "hae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "candidate_id": "267e8450e996"
+  },
+  "be5d017c5249": {
+    "algorithm": "hae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "candidate_id": "be5d017c5249"
+  },
+  "c49b2bab242a": {
+    "algorithm": "hae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "candidate_id": "c49b2bab242a"
+  },
+  "919c1d50cd21": {
+    "algorithm": "hae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "candidate_id": "919c1d50cd21"
+  },
+  "f5cd8892dd68": {
+    "algorithm": "hae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "candidate_id": "f5cd8892dd68"
+  },
+  "5906f69b03a3": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "5906f69b03a3"
+  },
+  "34dd5c89dfb1": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "34dd5c89dfb1"
+  },
+  "689a8d69eda6": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "689a8d69eda6"
+  },
+  "88c23d3dc093": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "88c23d3dc093"
+  },
+  "c8f7e5d177d7": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "c8f7e5d177d7"
+  },
+  "ec40658f6690": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "ec40658f6690"
+  },
+  "41012179970a": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "41012179970a"
+  },
+  "066dc83633f9": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "066dc83633f9"
+  },
+  "88ddf6835033": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "88ddf6835033"
+  },
+  "d484b82d4563": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "d484b82d4563"
+  },
+  "dbd6b7ddb60c": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "dbd6b7ddb60c"
+  },
+  "3111eaf88e2d": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "3111eaf88e2d"
+  },
+  "3e6e5a336863": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "3e6e5a336863"
+  },
+  "d75e4f9f8d03": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "d75e4f9f8d03"
+  },
+  "5251429b036b": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "5251429b036b"
+  },
+  "56095e86a6a6": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "56095e86a6a6"
+  },
+  "6312fb8c8aa5": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "6312fb8c8aa5"
+  },
+  "5d0c1151e157": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "5d0c1151e157"
+  },
+  "42a0bf10b46b": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "42a0bf10b46b"
+  },
+  "57fb1ae90069": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "57fb1ae90069"
+  },
+  "a0ca41962f6b": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "a0ca41962f6b"
+  },
+  "2ea38cf95c9e": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "2ea38cf95c9e"
+  },
+  "4ef3494ddcf2": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "4ef3494ddcf2"
+  },
+  "4b4ee1b3accb": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "4b4ee1b3accb"
+  },
+  "e46ed32691e5": {
+    "algorithm": "gae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "e46ed32691e5"
+  },
+  "49dab8822645": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "49dab8822645"
+  },
+  "11f9a873a0fd": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "11f9a873a0fd"
+  },
+  "43c2537a949f": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "43c2537a949f"
+  },
+  "bd1ffc38216f": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "bd1ffc38216f"
+  },
+  "55d7bba8ff45": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "55d7bba8ff45"
+  },
+  "1590ba60b6bb": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "1590ba60b6bb"
+  },
+  "2145d5c82274": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "2145d5c82274"
+  },
+  "284343bcfa9f": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "284343bcfa9f"
+  },
+  "1ff98296d5f1": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "1ff98296d5f1"
+  },
+  "2bf8552d881d": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "2bf8552d881d"
+  },
+  "a23d231cd75c": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "a23d231cd75c"
+  },
+  "2a248ff5c911": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "2a248ff5c911"
+  },
+  "0c20ab07a6a1": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "0c20ab07a6a1"
+  },
+  "449b3af7feb4": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "449b3af7feb4"
+  },
+  "b9827b198a52": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "b9827b198a52"
+  },
+  "274ae1d8d319": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "274ae1d8d319"
+  },
+  "256b095b0b33": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "256b095b0b33"
+  },
+  "84563fbb4585": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "84563fbb4585"
+  },
+  "fe5d9cb57a9e": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "fe5d9cb57a9e"
+  },
+  "b62a2d94cd4a": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "b62a2d94cd4a"
+  },
+  "4b4700c31e01": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "localization_budget_fraction": 0.1,
+    "candidate_id": "4b4700c31e01"
+  },
+  "81d10b47b34f": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "localization_budget_fraction": 0.25,
+    "candidate_id": "81d10b47b34f"
+  },
+  "ee739f6d2b5e": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "localization_budget_fraction": 0.5,
+    "candidate_id": "ee739f6d2b5e"
+  },
+  "805b107f1cf6": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "localization_budget_fraction": 0.75,
+    "candidate_id": "805b107f1cf6"
+  },
+  "cc20c55b4a96": {
+    "algorithm": "gae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "localization_budget_fraction": 0.9,
+    "candidate_id": "cc20c55b4a96"
+  },
+  "d284e5f45601": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 10,
+    "candidate_id": "d284e5f45601"
+  },
+  "7a201d81a8d9": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 30,
+    "candidate_id": "7a201d81a8d9"
+  },
+  "31ba88a2331f": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 100,
+    "candidate_id": "31ba88a2331f"
+  },
+  "7eaddafb2c03": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 10,
+    "candidate_id": "7eaddafb2c03"
+  },
+  "5b2ae3a02bb0": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 30,
+    "candidate_id": "5b2ae3a02bb0"
+  },
+  "5a8c961f346d": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 100,
+    "candidate_id": "5a8c961f346d"
+  },
+  "3c62bd373e3b": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 10,
+    "candidate_id": "3c62bd373e3b"
+  },
+  "921c6ad587fb": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 30,
+    "candidate_id": "921c6ad587fb"
+  },
+  "46bfd702a4b7": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 100,
+    "candidate_id": "46bfd702a4b7"
+  },
+  "2237c2c6851d": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 10,
+    "candidate_id": "2237c2c6851d"
+  },
+  "014c9be2172d": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 30,
+    "candidate_id": "014c9be2172d"
+  },
+  "852a579748e4": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 100,
+    "candidate_id": "852a579748e4"
+  },
+  "efaec64c26ec": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 10,
+    "candidate_id": "efaec64c26ec"
+  },
+  "d2afa4378b28": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 30,
+    "candidate_id": "d2afa4378b28"
+  },
+  "5260e0882b19": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 100,
+    "candidate_id": "5260e0882b19"
+  },
+  "c0c3a2549922": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 10,
+    "candidate_id": "c0c3a2549922"
+  },
+  "c8abb5507984": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 30,
+    "candidate_id": "c8abb5507984"
+  },
+  "e1dae3992860": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 100,
+    "candidate_id": "e1dae3992860"
+  },
+  "93c97dc41757": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 10,
+    "candidate_id": "93c97dc41757"
+  },
+  "ea2f92738be4": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 30,
+    "candidate_id": "ea2f92738be4"
+  },
+  "ef9e7f2ee9e9": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 100,
+    "candidate_id": "ef9e7f2ee9e9"
+  },
+  "8dd69430ea54": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 10,
+    "candidate_id": "8dd69430ea54"
+  },
+  "bc25dc7c2808": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 30,
+    "candidate_id": "bc25dc7c2808"
+  },
+  "ee1e5a7238c2": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 100,
+    "candidate_id": "ee1e5a7238c2"
+  },
+  "a9ec747ad6a2": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 10,
+    "candidate_id": "a9ec747ad6a2"
+  },
+  "d8d15d6a5b8c": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 30,
+    "candidate_id": "d8d15d6a5b8c"
+  },
+  "4f96ad8ee3a0": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 100,
+    "candidate_id": "4f96ad8ee3a0"
+  },
+  "06a08577eb7b": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 10,
+    "candidate_id": "06a08577eb7b"
+  },
+  "a3b48fcba7d5": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 30,
+    "candidate_id": "a3b48fcba7d5"
+  },
+  "2f7acc8c57f9": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 100,
+    "candidate_id": "2f7acc8c57f9"
+  },
+  "90a2bbcf24b5": {
+    "algorithm": "uniform",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "candidate_id": "90a2bbcf24b5"
+  },
+  "b5e0706e4878": {
+    "algorithm": "uniform",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "candidate_id": "b5e0706e4878"
+  },
+  "5a19dcd45454": {
+    "algorithm": "uniform",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "candidate_id": "5a19dcd45454"
+  },
+  "73694e9ece8f": {
+    "algorithm": "uniform",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "candidate_id": "73694e9ece8f"
+  },
+  "4f7eddee0da6": {
+    "algorithm": "uniform",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "candidate_id": "4f7eddee0da6"
+  },
+  "45e4b332f8ef": {
+    "algorithm": "uniform",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "candidate_id": "45e4b332f8ef"
+  },
+  "76938e1011b3": {
+    "algorithm": "uniform",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "candidate_id": "76938e1011b3"
+  },
+  "f7d0f01bde86": {
+    "algorithm": "uniform",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "candidate_id": "f7d0f01bde86"
+  },
+  "4c23f04c2615": {
+    "algorithm": "uniform",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "candidate_id": "4c23f04c2615"
+  },
+  "7fccd8c26543": {
+    "algorithm": "uniform",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "candidate_id": "7fccd8c26543"
+  },
+  "76c4828e199e": {
+    "algorithm": "gaussian",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "candidate_id": "76c4828e199e"
+  },
+  "920295419e81": {
+    "algorithm": "gaussian",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "candidate_id": "920295419e81"
+  },
+  "a8d04f03bb90": {
+    "algorithm": "gaussian",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "candidate_id": "a8d04f03bb90"
+  },
+  "ffa39668afa7": {
+    "algorithm": "gaussian",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "candidate_id": "ffa39668afa7"
+  },
+  "f175c1effe80": {
+    "algorithm": "gaussian",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "candidate_id": "f175c1effe80"
+  },
+  "47cfa8ae5f37": {
+    "algorithm": "gaussian",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "candidate_id": "47cfa8ae5f37"
+  },
+  "84a201fa6fce": {
+    "algorithm": "gaussian",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "candidate_id": "84a201fa6fce"
+  },
+  "f41e0a8d6846": {
+    "algorithm": "gaussian",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "candidate_id": "f41e0a8d6846"
+  },
+  "e7850c1fb501": {
+    "algorithm": "gaussian",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "candidate_id": "e7850c1fb501"
+  },
+  "49ebd04f020a": {
+    "algorithm": "gaussian",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "candidate_id": "49ebd04f020a"
+  },
+  "5e4e2bd4542e": {
+    "algorithm": "cubic",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "candidate_id": "5e4e2bd4542e"
+  },
+  "082cc7ae4ba3": {
+    "algorithm": "cubic",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "candidate_id": "082cc7ae4ba3"
+  },
+  "cefd37f5da3d": {
+    "algorithm": "cubic",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "candidate_id": "cefd37f5da3d"
+  },
+  "bc24461e27e0": {
+    "algorithm": "cubic",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "candidate_id": "bc24461e27e0"
+  },
+  "81b25e7c41e8": {
+    "algorithm": "cubic",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "candidate_id": "81b25e7c41e8"
+  },
+  "2064f0fd7a57": {
+    "algorithm": "cubic",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "candidate_id": "2064f0fd7a57"
+  },
+  "ada7921ae7d9": {
+    "algorithm": "cubic",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "candidate_id": "ada7921ae7d9"
+  },
+  "7113727e597f": {
+    "algorithm": "cubic",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "candidate_id": "7113727e597f"
+  },
+  "7b773e21ee8c": {
+    "algorithm": "cubic",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "candidate_id": "7b773e21ee8c"
+  },
+  "c39d7550e400": {
+    "algorithm": "cubic",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "candidate_id": "c39d7550e400"
+  },
+  "8ca2e23f8556": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 30,
+    "candidate_id": "8ca2e23f8556"
+  },
+  "51eaad215f92": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 100,
+    "candidate_id": "51eaad215f92"
+  },
+  "abd3ae941c37": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 30,
+    "candidate_id": "abd3ae941c37"
+  },
+  "391e48f50e16": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 100,
+    "candidate_id": "391e48f50e16"
+  },
+  "4c64499e9313": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 30,
+    "candidate_id": "4c64499e9313"
+  },
+  "cba87aa02177": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 100,
+    "candidate_id": "cba87aa02177"
+  },
+  "130d6a1a484b": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 30,
+    "candidate_id": "130d6a1a484b"
+  },
+  "28f51dbe312e": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 100,
+    "candidate_id": "28f51dbe312e"
+  },
+  "2685009b09e6": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 30,
+    "candidate_id": "2685009b09e6"
+  },
+  "de4e32afe40b": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 100,
+    "candidate_id": "de4e32afe40b"
+  },
+  "38109fa5bad7": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 30,
+    "candidate_id": "38109fa5bad7"
+  },
+  "52e2b3377886": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 100,
+    "candidate_id": "52e2b3377886"
+  },
+  "3751caaccbcc": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 30,
+    "candidate_id": "3751caaccbcc"
+  },
+  "88351fbd7a2d": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 100,
+    "candidate_id": "88351fbd7a2d"
+  },
+  "7859e8cc4157": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 30,
+    "candidate_id": "7859e8cc4157"
+  },
+  "0e928f2d4669": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 100,
+    "candidate_id": "0e928f2d4669"
+  },
+  "e979a27feec3": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 30,
+    "candidate_id": "e979a27feec3"
+  },
+  "867a843a4ba0": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 100,
+    "candidate_id": "867a843a4ba0"
+  },
+  "246d0dea9177": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 30,
+    "candidate_id": "246d0dea9177"
+  },
+  "339b2de59e13": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 100,
+    "candidate_id": "339b2de59e13"
+  },
+  "92c8a9e0f635": {
+    "algorithm": "geometric",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "candidate_id": "92c8a9e0f635"
+  },
+  "c242558fbefb": {
+    "algorithm": "geometric",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "candidate_id": "c242558fbefb"
+  },
+  "d4fb3dec8fc5": {
+    "algorithm": "geometric",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "candidate_id": "d4fb3dec8fc5"
+  },
+  "afef390b1d65": {
+    "algorithm": "geometric",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "candidate_id": "afef390b1d65"
+  },
+  "9374ee29a6ef": {
+    "algorithm": "geometric",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "candidate_id": "9374ee29a6ef"
+  },
+  "ccf17f30edfe": {
+    "algorithm": "geometric",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "candidate_id": "ccf17f30edfe"
+  },
+  "09a157df7b28": {
+    "algorithm": "geometric",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "candidate_id": "09a157df7b28"
+  },
+  "2dc0d2c5860c": {
+    "algorithm": "geometric",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "candidate_id": "2dc0d2c5860c"
+  },
+  "1f96d5eaad44": {
+    "algorithm": "geometric",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "candidate_id": "1f96d5eaad44"
+  },
+  "2502144f4cc5": {
+    "algorithm": "geometric",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "candidate_id": "2502144f4cc5"
+  },
+  "d3df24559000": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.03,
+    "candidate_id": "d3df24559000"
+  },
+  "7849075b2863": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.1,
+    "candidate_id": "7849075b2863"
+  },
+  "e1f0b42b519c": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.3,
+    "candidate_id": "e1f0b42b519c"
+  },
+  "c2e16320a6fb": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 1.0,
+    "candidate_id": "c2e16320a6fb"
+  },
+  "f75996f5e8de": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 3.0,
+    "candidate_id": "f75996f5e8de"
+  },
+  "ee8c510510c9": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.03,
+    "candidate_id": "ee8c510510c9"
+  },
+  "c3e424378d0c": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.1,
+    "candidate_id": "c3e424378d0c"
+  },
+  "d45677fe1456": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 0.3,
+    "candidate_id": "d45677fe1456"
+  },
+  "4492ff02768d": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 1.0,
+    "candidate_id": "4492ff02768d"
+  },
+  "c43bd9197f80": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 3.0,
+    "candidate_id": "c43bd9197f80"
+  },
+  "e8de13889886": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 10.0,
+    "candidate_id": "e8de13889886"
+  },
+  "eeec20d4f634": {
+    "algorithm": "miqae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 10.0,
+    "candidate_id": "eeec20d4f634"
+  },
+  "e2170cdd0280": {
+    "algorithm": "chebae",
+    "depth_rule": "budget",
+    "depth_factor": null,
+    "planning_factor": 30.0,
+    "candidate_id": "e2170cdd0280"
+  },
+  "d6c20d9deef9": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 10,
+    "candidate_id": "d6c20d9deef9"
+  },
+  "7067bc6b8a5a": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 10,
+    "candidate_id": "7067bc6b8a5a"
+  },
+  "770289c7c302": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 10,
+    "candidate_id": "770289c7c302"
+  },
+  "90d25548453e": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 10,
+    "candidate_id": "90d25548453e"
+  },
+  "40e53acc3155": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 10,
+    "candidate_id": "40e53acc3155"
+  },
+  "57af126aee8e": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 10,
+    "candidate_id": "57af126aee8e"
+  },
+  "877d58927b63": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 10,
+    "candidate_id": "877d58927b63"
+  },
+  "fae16f41aca2": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 10,
+    "candidate_id": "fae16f41aca2"
+  },
+  "f4cf9afa5d84": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 10,
+    "candidate_id": "f4cf9afa5d84"
+  },
+  "b692b438ac5e": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 10,
+    "candidate_id": "b692b438ac5e"
+  },
+  "a2fd95bf0997": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 5,
+    "candidate_id": "a2fd95bf0997"
+  },
+  "cc5191d3f7be": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 5,
+    "candidate_id": "cc5191d3f7be"
+  },
+  "cb4e85a98cc8": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 5,
+    "candidate_id": "cb4e85a98cc8"
+  },
+  "ac98aef36461": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 5,
+    "candidate_id": "ac98aef36461"
+  },
+  "6992a2010869": {
+    "algorithm": "powerlaw",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 5,
+    "candidate_id": "6992a2010869"
+  },
+  "e3fe72c10a5e": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 5,
+    "candidate_id": "e3fe72c10a5e"
+  },
+  "6630bde9572e": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 5,
+    "candidate_id": "6630bde9572e"
+  },
+  "3a0157617b23": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 5,
+    "candidate_id": "3a0157617b23"
+  },
+  "1b9154813058": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 5,
+    "candidate_id": "1b9154813058"
+  },
+  "8d797ed34b42": {
+    "algorithm": "powerlaw",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 5,
+    "candidate_id": "8d797ed34b42"
+  },
+  "265f5737d356": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.01,
+    "n_shots": 5,
+    "candidate_id": "265f5737d356"
+  },
+  "3db4880f71fe": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.03,
+    "n_shots": 5,
+    "candidate_id": "3db4880f71fe"
+  },
+  "8046cbf14617": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.1,
+    "n_shots": 5,
+    "candidate_id": "8046cbf14617"
+  },
+  "026a96880de3": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 0.3,
+    "n_shots": 5,
+    "candidate_id": "026a96880de3"
+  },
+  "7cab33c12a9c": {
+    "algorithm": "mlae",
+    "depth_rule": "linear",
+    "depth_factor": 1.0,
+    "n_shots": 5,
+    "candidate_id": "7cab33c12a9c"
+  },
+  "d2013317e7cf": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.03,
+    "n_shots": 5,
+    "candidate_id": "d2013317e7cf"
+  },
+  "dd649f4ae683": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.1,
+    "n_shots": 5,
+    "candidate_id": "dd649f4ae683"
+  },
+  "12c839e6614c": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 0.3,
+    "n_shots": 5,
+    "candidate_id": "12c839e6614c"
+  },
+  "c4071e00e916": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 1.0,
+    "n_shots": 5,
+    "candidate_id": "c4071e00e916"
+  },
+  "bb4ae680eab2": {
+    "algorithm": "mlae",
+    "depth_rule": "log",
+    "depth_factor": 3.0,
+    "n_shots": 5,
+    "candidate_id": "bb4ae680eab2"
+  }
+}

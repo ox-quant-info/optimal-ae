@@ -1,0 +1,24 @@
+algorithm,label,candidate_id,calibration_rank,setting,mean_Q_epsilon95,selected,gap_to_best_percent
+hae,HAE,60046f08061d,1,"linear, factor=0.1",6.316830807085704,True,0.0
+hae,HAE,919c1d50cd21,2,"log, factor=1",6.937177102304552,False,9.820530486949153
+gae,GAE,41012179970a,1,"linear, factor=0.03, c=0.25",11.368521774382327,True,0.0
+gae,GAE,066dc83633f9,2,"linear, factor=0.03, c=0.5",12.277740307160313,False,7.997684754642487
+gaussian,GLSAE,e7850c1fb501,2,"log, factor=1",7.9688888463933525,True,0.0
+gaussian,GLSAE,a8d04f03bb90,1,"linear, factor=0.1",7.99575049458318,False,0.3370814765722985
+uniform,ULSAE,b5e0706e4878,1,"linear, factor=0.03",8.643746315582597,True,0.0
+uniform,ULSAE,f7d0f01bde86,2,"log, factor=0.3",8.73068699339376,False,1.0058217193906982
+cubic,Cubic WLSAE,5e4e2bd4542e,1,"linear, factor=0.01",13.254382245901148,True,0.0
+cubic,Cubic WLSAE,ada7921ae7d9,2,"log, factor=0.1",13.352466354257414,False,0.7400126730659151
+powerlaw,Power-law AE,cc5191d3f7be,1,"linear, factor=0.03, n0=5",7.992978525278844,True,0.0
+powerlaw,Power-law AE,3a0157617b23,2,"log, factor=0.3, n0=5",8.277795997909008,False,3.563345900772674
+powerlaw,Power-law AE,7eaddafb2c03,2,"linear, factor=0.03, n0=10",10.357246678917972,False,29.579313220494964
+powerlaw,Power-law AE,8dd69430ea54,1,"log, factor=0.3, n0=10",10.761392779265293,False,34.63557727861992
+mlae,MLAE,fae16f41aca2,2,"log, factor=0.3, n0=10",11.788160634010978,True,0.0
+mlae,MLAE,12c839e6614c,4,"log, factor=0.3, n0=5",11.83874233286196,False,0.4290889853082236
+mlae,MLAE,7067bc6b8a5a,1,"linear, factor=0.03, n0=10",12.591915716764953,False,6.81832482359459
+geometric,Geometric ML,afef390b1d65,1,"linear, factor=0.3",8.027032189943993,True,0.0
+geometric,Geometric ML,2502144f4cc5,2,"log, factor=3",8.510845220152511,False,6.027296499628143
+chebae,ChebAE,e2170cdd0280,2,b=30,7.646160476709047,True,0.0
+chebae,ChebAE,e8de13889886,1,b=10,7.687118711640065,False,0.5356706160664526
+miqae,Modified IAE,eeec20d4f634,1,b=10,8.692216826690334,True,0.0
+miqae,Modified IAE,c43bd9197f80,2,b=3,9.850274695155907,False,13.322928909339193

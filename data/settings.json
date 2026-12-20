@@ -1,0 +1,1278 @@
+[
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 5,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.25,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 5,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "tilt": {
+        "kind": "tilted_harmonic",
+        "beta": 2
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.25,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 5,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "tilt": {
+        "kind": "tilted_harmonic",
+        "beta": 4
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.25,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 5,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "tilt": {
+        "kind": "tilted_harmonic",
+        "beta": 8
+      }
+    }
+  },
+  {},
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.25,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 10,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 10.0,
+      "chebae_planning_factor": 10.0,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 30.0,
+      "chebae_planning_factor": 30.0,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 10.0,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 10.0,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 3.0,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 3.0,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 5,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.1,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.75,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.9,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 30,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 100,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 100,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.25,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.03,
+      "chebae_planning_factor": 0.03,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.1,
+      "chebae_planning_factor": 0.1,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.3,
+      "chebae_planning_factor": 0.3,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 1.0,
+      "chebae_planning_factor": 1.0,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 3.0,
+      "chebae_planning_factor": 3.0,
+      "miqae_planning_factor": null,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.03,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 0.03,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.1,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 0.1,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 0.3,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 0.3,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  },
+  {
+    "options": {
+      "grid_factor": 50.0,
+      "grid_rule": "shared",
+      "ls_exact": true,
+      "ls_per_period": 16,
+      "ls_candidates": 4,
+      "ls_newton_steps": 6,
+      "ls_bisections": 22,
+      "gae_delta": 0.05,
+      "localization_constant": 4.0,
+      "localization_budget_fraction": 0.5,
+      "gae_depth_rule": "query_fraction",
+      "gae_postprocess": "ls_grid",
+      "powerlaw_n_shots": 10,
+      "powerlaw_postprocess": "mle_grid",
+      "mle_per_period": 32,
+      "mle_candidates": 8,
+      "mle_memory_mb": 256.0,
+      "hae_rejection_factor": 2.0,
+      "mlae_n_shots": 30,
+      "geometric_ratio": 1.45,
+      "ladder_postprocess": "mle_grid",
+      "adaptive_delta": 0.05,
+      "adaptive_planning_factor": 1.0,
+      "chebae_planning_factor": null,
+      "miqae_planning_factor": 1.0,
+      "chebae_batch": 100,
+      "chebae_nu": 8.0,
+      "chebae_growth": 2.0,
+      "miqae_batch": 1,
+      "miqae_interval": "beta",
+      "adaptive_max_batches": 1000000
+    },
+    "windows": {
+      "uniform": {
+        "kind": "uniform"
+      },
+      "gaussian": {
+        "kind": "gaussian",
+        "sigma": 5.0
+      },
+      "cubic": {
+        "kind": "cubic",
+        "floor": 0.01
+      }
+    }
+  }
+]

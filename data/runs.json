@@ -1,0 +1,9826 @@
+{
+  "run0000": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0001": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0002": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0003": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0004": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0005": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0006": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0007": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0008": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0009": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0010": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0011": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0012": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 4096,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0013": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 8192,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0014": {
+    "group": "depth",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0015": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0016": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0017": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0018": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0019": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0020": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0021": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0022": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0023": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0024": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0025": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0026": {
+    "group": "depth",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0027": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0028": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0029": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0030": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0031": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0032": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0033": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0034": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0035": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0036": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0037": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0038": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0039": {
+    "group": "depth",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0040": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0041": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0042": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0043": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0044": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0045": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0046": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0047": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0048": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0049": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0050": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0051": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0052": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 4096,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0053": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 8192,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0054": {
+    "group": "depth",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0055": {
+    "group": "depth",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0056": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0057": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0058": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0059": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0060": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0061": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0062": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0063": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0064": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0065": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0066": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0067": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0068": {
+    "group": "depth",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0069": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 1,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0070": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 2,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0071": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 4,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0072": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 8,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0073": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 16,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0074": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 32,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0075": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 64,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0076": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 128,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0077": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 256,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0078": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 512,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0079": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 1024,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0080": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 2048,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0081": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 4096,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0082": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 8192,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0083": {
+    "group": "depth",
+    "method": "t2",
+    "Q": 100000,
+    "D": 10000,
+    "config": 1,
+    "batch_size": 100
+  },
+  "run0084": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 1,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0085": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 2,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0086": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 4,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0087": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 8,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0088": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 16,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0089": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 32,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0090": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 64,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0091": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 128,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0092": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 256,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0093": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 512,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0094": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 1024,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0095": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 2048,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0096": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 4096,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0097": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 8192,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0098": {
+    "group": "depth",
+    "method": "t4",
+    "Q": 100000,
+    "D": 10000,
+    "config": 2,
+    "batch_size": 100
+  },
+  "run0099": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 1,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0100": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 2,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0101": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 4,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0102": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 8,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0103": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 16,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0104": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 32,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0105": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 64,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0106": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 128,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0107": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 256,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0108": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 512,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0109": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 1024,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0110": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 2048,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0111": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 4096,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0112": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 8192,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0113": {
+    "group": "depth",
+    "method": "t8",
+    "Q": 100000,
+    "D": 10000,
+    "config": 3,
+    "batch_size": 100
+  },
+  "run0114": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 1,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0115": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 2,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0116": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 4,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0117": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 8,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0118": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 16,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0119": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 32,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0120": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 64,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0121": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 128,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0122": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 256,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0123": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 512,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0124": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 1024,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0125": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 2048,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0126": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 4096,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0127": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 8192,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0128": {
+    "group": "depth",
+    "method": "tilt_ls",
+    "Q": 100000,
+    "D": 10000,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0129": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 1,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0130": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 2,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0131": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 4,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0132": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 8,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0133": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 16,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0134": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 32,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0135": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 64,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0136": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 128,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0137": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 256,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0138": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 512,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0139": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 1024,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0140": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 2048,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0141": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 4096,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0142": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 8192,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0143": {
+    "group": "depth",
+    "method": "tilt_mle",
+    "Q": 100000,
+    "D": 10000,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0144": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 1,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0145": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 2,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0146": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 4,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0147": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 8,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0148": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 16,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0149": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 32,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0150": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 64,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0151": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 128,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0152": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 256,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0153": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 512,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0154": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 1024,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0155": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 2048,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0156": {
+    "group": "depth",
+    "method": "gae_mod",
+    "Q": 100000,
+    "D": 3000,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0157": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 1,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0158": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 2,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0159": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 4,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0160": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 8,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0161": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 16,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0162": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 32,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0163": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 64,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0164": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 128,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0165": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 256,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0166": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 512,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0167": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 1024,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0168": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 2048,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0169": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 4096,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0170": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 8192,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0171": {
+    "group": "depth",
+    "method": "hae_mle",
+    "Q": 100000,
+    "D": 10000,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0172": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0173": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0174": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0175": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0176": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0177": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0178": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0179": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0180": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0181": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0182": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0183": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0184": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 4096,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0185": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 8192,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0186": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0187": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0188": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0189": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0190": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0191": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0192": {
+    "group": "pooled",
+    "method": "hae",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0193": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0194": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0195": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0196": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0197": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0198": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0199": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0200": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0201": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0202": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0203": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0204": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0205": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0206": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0207": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0208": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0209": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0210": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0211": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0212": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0213": {
+    "group": "pooled",
+    "method": "gae",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0214": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0215": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0216": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0217": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0218": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0219": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0220": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0221": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0222": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0223": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0224": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0225": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0226": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0227": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0228": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0229": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0230": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0231": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0232": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0233": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0234": {
+    "group": "pooled",
+    "method": "powerlaw",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0235": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0236": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0237": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0238": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0239": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0240": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0241": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0242": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0243": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0244": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0245": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0246": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0247": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0248": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0249": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0250": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0251": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0252": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0253": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0254": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0255": {
+    "group": "pooled",
+    "method": "uniform",
+    "Q": 100000,
+    "D": 3000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0256": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0257": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 2,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0258": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0259": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 8,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0260": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 16,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0261": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 32,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0262": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 64,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0263": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 128,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0264": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 256,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0265": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 512,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0266": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 1024,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0267": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 2048,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0268": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 4096,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0269": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 8192,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0270": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0271": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0272": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0273": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0274": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0275": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0276": {
+    "group": "pooled",
+    "method": "gaussian",
+    "Q": 100000,
+    "D": 10000,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0277": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0278": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0279": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0280": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0281": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0282": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0283": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0284": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0285": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0286": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0287": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0288": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0289": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0290": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0291": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0292": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0293": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0294": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0295": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0296": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0297": {
+    "group": "pooled",
+    "method": "classical",
+    "Q": 100000,
+    "D": 1,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0298": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 1024,
+    "D": 102,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0299": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 2048,
+    "D": 204,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0300": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 4096,
+    "D": 409,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0301": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 8192,
+    "D": 819,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0302": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 16384,
+    "D": 1638,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0303": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 32768,
+    "D": 3276,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0304": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 65536,
+    "D": 6553,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0305": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 131072,
+    "D": 13107,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0306": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 262144,
+    "D": 26214,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0307": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 524288,
+    "D": 52428,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0308": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 1048576,
+    "D": 104857,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0309": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 1024,
+    "D": 147,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0310": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 2048,
+    "D": 268,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0311": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 4096,
+    "D": 492,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0312": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 8192,
+    "D": 909,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0313": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 16384,
+    "D": 1688,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0314": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 32768,
+    "D": 3151,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0315": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 65536,
+    "D": 5909,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0316": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 131072,
+    "D": 11123,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0317": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 262144,
+    "D": 21010,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0318": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 524288,
+    "D": 39809,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0319": {
+    "group": "budget",
+    "method": "hae",
+    "Q": 1048576,
+    "D": 75638,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0320": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 1024,
+    "D": 30,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0321": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 2048,
+    "D": 61,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0322": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 4096,
+    "D": 122,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0323": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 8192,
+    "D": 245,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0324": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 16384,
+    "D": 491,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0325": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 32768,
+    "D": 983,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0326": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 65536,
+    "D": 1966,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0327": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 131072,
+    "D": 3932,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0328": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 262144,
+    "D": 7864,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0329": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 524288,
+    "D": 15728,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0330": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 6,
+    "batch_size": 100
+  },
+  "run0331": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 1024,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0332": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 2048,
+    "D": 61,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0333": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 4096,
+    "D": 122,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0334": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 8192,
+    "D": 245,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0335": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 16384,
+    "D": 491,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0336": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 32768,
+    "D": 983,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0337": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 65536,
+    "D": 1966,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0338": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 131072,
+    "D": 3932,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0339": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 262144,
+    "D": 7864,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0340": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 524288,
+    "D": 15728,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0341": {
+    "group": "budget",
+    "method": "gae",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0342": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1024,
+    "D": 44,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0343": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 2048,
+    "D": 80,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0344": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 4096,
+    "D": 147,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0345": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 8192,
+    "D": 272,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0346": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 16384,
+    "D": 506,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0347": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 32768,
+    "D": 945,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0348": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 65536,
+    "D": 1772,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0349": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 131072,
+    "D": 3336,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0350": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 262144,
+    "D": 6303,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0351": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 524288,
+    "D": 11942,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0352": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1048576,
+    "D": 22691,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0353": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1024,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0354": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 2048,
+    "D": 61,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0355": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 4096,
+    "D": 122,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0356": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 8192,
+    "D": 245,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0357": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 16384,
+    "D": 491,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0358": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 32768,
+    "D": 983,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0359": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 65536,
+    "D": 1966,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0360": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 131072,
+    "D": 3932,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0361": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 262144,
+    "D": 7864,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0362": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 524288,
+    "D": 15728,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0363": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0364": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 1024,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0365": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 2048,
+    "D": 61,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0366": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 4096,
+    "D": 122,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0367": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 8192,
+    "D": 245,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0368": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 16384,
+    "D": 491,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0369": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 32768,
+    "D": 983,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0370": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 65536,
+    "D": 1966,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0371": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 131072,
+    "D": 3932,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0372": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 262144,
+    "D": 7864,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0373": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 524288,
+    "D": 15728,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0374": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0375": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 1024,
+    "D": 44,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0376": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 2048,
+    "D": 80,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0377": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 4096,
+    "D": 147,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0378": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 8192,
+    "D": 272,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0379": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 16384,
+    "D": 506,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0380": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 32768,
+    "D": 945,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0381": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 65536,
+    "D": 1772,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0382": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 131072,
+    "D": 3336,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0383": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 262144,
+    "D": 6303,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0384": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 524288,
+    "D": 11942,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0385": {
+    "group": "budget",
+    "method": "uniform",
+    "Q": 1048576,
+    "D": 22691,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0386": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 1024,
+    "D": 102,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0387": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 2048,
+    "D": 204,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0388": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 4096,
+    "D": 409,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0389": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 8192,
+    "D": 819,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0390": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 16384,
+    "D": 1638,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0391": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 32768,
+    "D": 3276,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0392": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 65536,
+    "D": 6553,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0393": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 131072,
+    "D": 13107,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0394": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 262144,
+    "D": 26214,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0395": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 524288,
+    "D": 52428,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0396": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 1048576,
+    "D": 104857,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0397": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 1024,
+    "D": 147,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0398": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 2048,
+    "D": 268,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0399": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 4096,
+    "D": 492,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0400": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 8192,
+    "D": 909,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0401": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 16384,
+    "D": 1688,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0402": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 32768,
+    "D": 3151,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0403": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 65536,
+    "D": 5909,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0404": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 131072,
+    "D": 11123,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0405": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 262144,
+    "D": 21010,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0406": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 524288,
+    "D": 39809,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0407": {
+    "group": "budget",
+    "method": "gaussian",
+    "Q": 1048576,
+    "D": 75638,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0408": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 1024,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0409": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 2048,
+    "D": 20,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0410": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 4096,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0411": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 8192,
+    "D": 81,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0412": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 16384,
+    "D": 163,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0413": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 32768,
+    "D": 327,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0414": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 65536,
+    "D": 655,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0415": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 131072,
+    "D": 1310,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0416": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 262144,
+    "D": 2621,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0417": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 524288,
+    "D": 5242,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0418": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 1048576,
+    "D": 10485,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0419": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 1024,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0420": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 2048,
+    "D": 26,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0421": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 4096,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0422": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 8192,
+    "D": 90,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0423": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 16384,
+    "D": 168,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0424": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 32768,
+    "D": 315,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0425": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 65536,
+    "D": 590,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0426": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 131072,
+    "D": 1112,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0427": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 262144,
+    "D": 2101,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0428": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 524288,
+    "D": 3980,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0429": {
+    "group": "budget",
+    "method": "cubic",
+    "Q": 1048576,
+    "D": 7563,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0430": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 1024,
+    "D": 30,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0431": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 2048,
+    "D": 61,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0432": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 4096,
+    "D": 122,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0433": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 8192,
+    "D": 245,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0434": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 16384,
+    "D": 491,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0435": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 32768,
+    "D": 983,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0436": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 65536,
+    "D": 1966,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0437": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 131072,
+    "D": 3932,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0438": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 262144,
+    "D": 7864,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0439": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 524288,
+    "D": 15728,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0440": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0441": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 1024,
+    "D": 44,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0442": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 2048,
+    "D": 80,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0443": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 4096,
+    "D": 147,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0444": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 8192,
+    "D": 272,
+    "config": 7,
+    "batch_size": 100
+  },
+  "run0445": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 1024,
+    "D": 307,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0446": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 2048,
+    "D": 614,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0447": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 4096,
+    "D": 1228,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0448": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 8192,
+    "D": 2457,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0449": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 16384,
+    "D": 4915,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0450": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 32768,
+    "D": 9830,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0451": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 65536,
+    "D": 19660,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0452": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 131072,
+    "D": 39321,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0453": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 262144,
+    "D": 78643,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0454": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 524288,
+    "D": 157286,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0455": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 1048576,
+    "D": 314572,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0456": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 1024,
+    "D": 443,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0457": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 2048,
+    "D": 805,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0458": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 4096,
+    "D": 1477,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0459": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 65536,
+    "D": 17727,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0460": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 524288,
+    "D": 119429,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0461": {
+    "group": "budget",
+    "method": "geometric",
+    "Q": 1048576,
+    "D": 226916,
+    "config": 5,
+    "batch_size": 100
+  },
+  "run0462": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 1024,
+    "D": 1024,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0463": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 2048,
+    "D": 2048,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0464": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 4096,
+    "D": 4096,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0465": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 8192,
+    "D": 8192,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0466": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 16384,
+    "D": 16384,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0467": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 32768,
+    "D": 32768,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0468": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 65536,
+    "D": 65536,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0469": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 131072,
+    "D": 131072,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0470": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 262144,
+    "D": 262144,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0471": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 524288,
+    "D": 524288,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0472": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 1048576,
+    "D": 1048576,
+    "config": 8,
+    "batch_size": 100
+  },
+  "run0473": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 1024,
+    "D": 1024,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0474": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 2048,
+    "D": 2048,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0475": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 4096,
+    "D": 4096,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0476": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 8192,
+    "D": 8192,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0477": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 16384,
+    "D": 16384,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0478": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 32768,
+    "D": 32768,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0479": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 65536,
+    "D": 65536,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0480": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 131072,
+    "D": 131072,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0481": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 262144,
+    "D": 262144,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0482": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 524288,
+    "D": 524288,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0483": {
+    "group": "budget",
+    "method": "chebae",
+    "Q": 1048576,
+    "D": 1048576,
+    "config": 9,
+    "batch_size": 100
+  },
+  "run0484": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 1024,
+    "D": 1024,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0485": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 2048,
+    "D": 2048,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0486": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 4096,
+    "D": 4096,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0487": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 8192,
+    "D": 8192,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0488": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 16384,
+    "D": 16384,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0489": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 32768,
+    "D": 32768,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0490": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 65536,
+    "D": 65536,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0491": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 131072,
+    "D": 131072,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0492": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 262144,
+    "D": 262144,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0493": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 524288,
+    "D": 524288,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0494": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 1048576,
+    "D": 1048576,
+    "config": 10,
+    "batch_size": 100
+  },
+  "run0495": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 1024,
+    "D": 1024,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0496": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 2048,
+    "D": 2048,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0497": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 4096,
+    "D": 4096,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0498": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 8192,
+    "D": 8192,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0499": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 16384,
+    "D": 16384,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0500": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 32768,
+    "D": 32768,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0501": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 65536,
+    "D": 65536,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0502": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 131072,
+    "D": 131072,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0503": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 262144,
+    "D": 262144,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0504": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 524288,
+    "D": 524288,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0505": {
+    "group": "budget",
+    "method": "miqae",
+    "Q": 1048576,
+    "D": 1048576,
+    "config": 11,
+    "batch_size": 100
+  },
+  "run0506": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1024,
+    "D": 30,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0507": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 2048,
+    "D": 61,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0508": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 4096,
+    "D": 122,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0509": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 8192,
+    "D": 245,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0510": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 16384,
+    "D": 491,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0511": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 32768,
+    "D": 983,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0512": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 65536,
+    "D": 1966,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0513": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 131072,
+    "D": 3932,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0514": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 262144,
+    "D": 7864,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0515": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 524288,
+    "D": 15728,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0516": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0517": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1024,
+    "D": 44,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0518": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 2048,
+    "D": 80,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0519": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 4096,
+    "D": 147,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0520": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 8192,
+    "D": 272,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0521": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 16384,
+    "D": 506,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0522": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 32768,
+    "D": 945,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0523": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 65536,
+    "D": 1772,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0524": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 131072,
+    "D": 3336,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0525": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 262144,
+    "D": 6303,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0526": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 524288,
+    "D": 11942,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0527": {
+    "group": "budget",
+    "method": "powerlaw",
+    "Q": 1048576,
+    "D": 22691,
+    "config": 0,
+    "batch_size": 100
+  },
+  "run0528": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 1024,
+    "D": 44,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0529": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 2048,
+    "D": 80,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0530": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 4096,
+    "D": 147,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0531": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 8192,
+    "D": 272,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0532": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 16384,
+    "D": 506,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0533": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 32768,
+    "D": 945,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0534": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 65536,
+    "D": 1772,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0535": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 131072,
+    "D": 3336,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0536": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 262144,
+    "D": 6303,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0537": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 524288,
+    "D": 11942,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0538": {
+    "group": "budget",
+    "method": "mlae",
+    "Q": 1048576,
+    "D": 22691,
+    "config": 12,
+    "batch_size": 100
+  },
+  "run0539": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 1024,
+    "D": 30,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0540": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 1048576,
+    "D": 31457,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0541": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 131072,
+    "D": 3932,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0542": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 16384,
+    "D": 491,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0543": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 2048,
+    "D": 61,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0544": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 262144,
+    "D": 7864,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0545": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 32768,
+    "D": 983,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0546": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 4096,
+    "D": 122,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0547": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 524288,
+    "D": 15728,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0548": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 65536,
+    "D": 1966,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0549": {
+    "group": "budget",
+    "method": "gae_combined",
+    "Q": 8192,
+    "D": 245,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0550": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 1024,
+    "D": 102,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0551": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 1048576,
+    "D": 104857,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0552": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 131072,
+    "D": 13107,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0553": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 16384,
+    "D": 1638,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0554": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 2048,
+    "D": 204,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0555": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 262144,
+    "D": 26214,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0556": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 32768,
+    "D": 3276,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0557": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 4096,
+    "D": 409,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0558": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 524288,
+    "D": 52428,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0559": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 65536,
+    "D": 6553,
+    "config": 4,
+    "batch_size": 25
+  },
+  "run0560": {
+    "group": "budget",
+    "method": "hae_mle",
+    "Q": 8192,
+    "D": 819,
+    "config": 4,
+    "batch_size": 25
+  },
+  "cal0000": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0001": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0002": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0003": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0004": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0005": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0006": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0007": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0008": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0009": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0010": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0011": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0012": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0013": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0014": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0015": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0016": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0017": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 4800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0018": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0019": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0020": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0021": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0022": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0023": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0024": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0025": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0026": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0027": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0028": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0029": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0030": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0031": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0032": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0033": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0034": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0035": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0036": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0037": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0038": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0039": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0040": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0041": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 482,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0042": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 1652,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0043": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0044": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0045": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 1000,
+    "D": 434,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0046": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 4000,
+    "D": 1446,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0047": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 16000,
+    "D": 4958,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0048": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 64000,
+    "D": 17349,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0049": {
+    "group": "calibration",
+    "method": "hae",
+    "Q": 256000,
+    "D": 61672,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0050": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 10,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0051": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 40,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0052": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 160,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0053": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 640,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0054": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0055": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 10,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0056": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 40,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0057": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 160,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0058": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 640,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0059": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0060": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0061": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0062": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0063": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0064": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0065": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 10,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0066": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 40,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0067": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 160,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0068": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 640,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0069": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0070": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 10,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0071": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 40,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0072": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 160,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0073": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 640,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0074": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0075": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 30,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0076": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 120,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0077": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 480,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0078": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0079": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0080": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 30,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0081": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 120,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0082": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 480,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0083": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0084": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0085": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0086": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0087": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0088": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0089": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0090": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 30,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0091": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 120,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0092": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 480,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0093": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0094": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0095": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 30,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0096": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 120,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0097": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 480,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0098": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0099": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0100": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 100,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0101": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 400,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0102": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0103": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0104": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0105": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 100,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0106": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 400,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0107": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0108": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0109": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0110": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0111": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0112": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0113": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0114": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0115": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 100,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0116": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 400,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0117": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0118": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0119": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0120": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 100,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0121": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 400,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0122": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0123": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0124": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0125": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0126": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0127": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 4800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0128": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0129": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0130": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 300,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0131": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 1200,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0132": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 4800,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0133": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 19200,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0134": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 76800,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0135": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 300,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0136": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 1200,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0137": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 4800,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0138": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 19200,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0139": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 76800,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0140": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 4,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0141": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 14,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0142": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 49,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0143": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 173,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0144": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 616,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0145": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 4,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0146": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 14,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0147": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 49,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0148": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 173,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0149": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 616,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0150": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0151": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0152": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0153": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0154": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0155": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 4,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0156": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 14,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0157": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 49,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0158": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 173,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0159": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 616,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0160": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 4,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0161": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 14,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0162": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 49,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0163": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 173,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0164": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 616,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0165": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 14,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0166": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 48,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0167": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 165,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0168": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 578,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0169": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0170": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 14,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0171": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 48,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0172": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 165,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0173": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 578,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0174": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0175": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0176": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0177": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0178": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0179": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0180": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 14,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0181": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 48,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0182": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 165,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0183": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 578,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0184": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0185": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 14,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0186": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 48,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0187": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 165,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0188": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 578,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0189": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 2055,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0190": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 43,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0191": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 144,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0192": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 495,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0193": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0194": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 13,
+    "batch_size": 100
+  },
+  "cal0195": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 43,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0196": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 144,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0197": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 495,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0198": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0199": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0200": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0201": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0202": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0203": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0204": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0205": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 43,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0206": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 144,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0207": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 495,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0208": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0209": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0210": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 43,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0211": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 144,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0212": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 495,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0213": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 1734,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0214": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 6167,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0215": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 144,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0216": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 482,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0217": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1652,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0218": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 5783,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0219": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 20557,
+    "config": 6,
+    "batch_size": 100
+  },
+  "cal0220": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0221": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 482,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0222": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1652,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0223": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0224": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0225": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 144,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0226": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 482,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0227": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1652,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0228": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 5783,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0229": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 20557,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0230": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 144,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0231": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 482,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0232": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 1652,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0233": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 5783,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0234": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 20557,
+    "config": 15,
+    "batch_size": 100
+  },
+  "cal0235": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 434,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0236": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 1446,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0237": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 4958,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0238": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 17349,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0239": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 61672,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0240": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 1000,
+    "D": 434,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0241": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 4000,
+    "D": 1446,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0242": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 16000,
+    "D": 4958,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0243": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 64000,
+    "D": 17349,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0244": {
+    "group": "calibration",
+    "method": "gae",
+    "Q": 256000,
+    "D": 61672,
+    "config": 14,
+    "batch_size": 100
+  },
+  "cal0245": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0246": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0247": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0248": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0249": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0250": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 10,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0251": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 40,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0252": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 160,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0253": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 640,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0254": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2560,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0255": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 10,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0256": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 40,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0257": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 160,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0258": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 640,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0259": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2560,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0260": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0261": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0262": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0263": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0264": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0265": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 30,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0266": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 120,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0267": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 480,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0268": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1920,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0269": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 7680,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0270": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0271": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0272": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0273": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0274": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0275": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 400,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0276": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 1600,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0277": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 6400,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0278": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 25600,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0279": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0280": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0281": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0282": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0283": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0284": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 4,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0285": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 14,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0286": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 49,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0287": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 173,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0288": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 616,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0289": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 4,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0290": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 14,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0291": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 49,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0292": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 173,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0293": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 616,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0294": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0295": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0296": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0297": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0298": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0299": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 14,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0300": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 48,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0301": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 165,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0302": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 578,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0303": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2055,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0304": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 578,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0305": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2055,
+    "config": 17,
+    "batch_size": 100
+  },
+  "cal0306": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0307": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0308": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0309": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0310": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0311": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 495,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0312": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1734,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0313": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 6167,
+    "config": 16,
+    "batch_size": 100
+  },
+  "cal0314": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0315": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0316": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0317": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0318": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0319": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0320": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0321": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0322": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0323": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0324": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0325": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0326": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0327": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0328": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0329": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0330": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0331": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0332": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0333": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 4800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0334": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0335": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0336": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 1000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0337": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 4000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0338": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 16000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0339": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 64000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0340": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 256000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0341": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0342": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0343": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0344": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0345": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0346": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0347": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0348": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0349": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0350": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0351": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0352": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0353": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0354": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0355": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0356": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0357": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 482,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0358": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 1652,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0359": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0360": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0361": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 1000,
+    "D": 434,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0362": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 4000,
+    "D": 1446,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0363": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 16000,
+    "D": 4958,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0364": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 64000,
+    "D": 17349,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0365": {
+    "group": "calibration",
+    "method": "uniform",
+    "Q": 256000,
+    "D": 61672,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0366": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0367": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0368": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0369": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0370": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0371": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0372": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0373": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0374": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0375": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0376": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0377": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0378": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0379": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0380": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0381": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0382": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0383": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 4800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0384": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0385": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0386": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 1000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0387": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 4000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0388": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 16000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0389": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 64000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0390": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 256000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0391": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0392": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0393": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0394": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0395": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0396": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0397": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0398": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0399": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0400": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0401": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0402": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0403": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0404": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0405": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0406": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0407": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 482,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0408": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 1652,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0409": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0410": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0411": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 1000,
+    "D": 434,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0412": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 4000,
+    "D": 1446,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0413": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 16000,
+    "D": 4958,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0414": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 64000,
+    "D": 17349,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0415": {
+    "group": "calibration",
+    "method": "gaussian",
+    "Q": 256000,
+    "D": 61672,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0416": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0417": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0418": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0419": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0420": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0421": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0422": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0423": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0424": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0425": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0426": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0427": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0428": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0429": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0430": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0431": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0432": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0433": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 4800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0434": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0435": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0436": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 1000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0437": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 4000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0438": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 16000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0439": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 64000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0440": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 256000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0441": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0442": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0443": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0444": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0445": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0446": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0447": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0448": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 165,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0449": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 578,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0450": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0451": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 43,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0452": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0453": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 495,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0454": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 1734,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0455": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0456": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0457": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 482,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0458": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 1652,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0459": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 5783,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0460": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 20557,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0461": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 1000,
+    "D": 434,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0462": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 4000,
+    "D": 1446,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0463": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 16000,
+    "D": 4958,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0464": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 64000,
+    "D": 17349,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0465": {
+    "group": "calibration",
+    "method": "cubic",
+    "Q": 256000,
+    "D": 61672,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0466": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0467": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0468": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0469": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0470": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0471": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 10,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0472": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 40,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0473": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 160,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0474": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 640,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0475": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0476": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0477": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0478": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0479": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0480": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0481": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0482": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0483": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0484": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0485": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 4,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0486": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 14,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0487": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 49,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0488": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 173,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0489": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 616,
+    "config": 18,
+    "batch_size": 100
+  },
+  "cal0490": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 10,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0491": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 40,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0492": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 16000,
+    "D": 160,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0493": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 64000,
+    "D": 640,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0494": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 2560,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0495": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 30,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0496": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 120,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0497": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 16000,
+    "D": 480,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0498": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 64000,
+    "D": 1920,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0499": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 7680,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0500": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 100,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0501": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0502": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 16000,
+    "D": 1600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0503": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 64000,
+    "D": 6400,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0504": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 25600,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0505": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 300,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0506": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 1200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0507": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 64000,
+    "D": 19200,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0508": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 76800,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0509": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 16000,
+    "D": 16000,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0510": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 4,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0511": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0512": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 16000,
+    "D": 49,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0513": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 64000,
+    "D": 173,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0514": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 616,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0515": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 1000,
+    "D": 14,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0516": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 48,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0517": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 2055,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0518": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 4000,
+    "D": 144,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0519": {
+    "group": "calibration",
+    "method": "geometric",
+    "Q": 256000,
+    "D": 6167,
+    "config": 5,
+    "batch_size": 100
+  },
+  "cal0520": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 19,
+    "batch_size": 100
+  },
+  "cal0521": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 19,
+    "batch_size": 100
+  },
+  "cal0522": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 19,
+    "batch_size": 100
+  },
+  "cal0523": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 19,
+    "batch_size": 100
+  },
+  "cal0524": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 19,
+    "batch_size": 100
+  },
+  "cal0525": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 20,
+    "batch_size": 100
+  },
+  "cal0526": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 20,
+    "batch_size": 100
+  },
+  "cal0527": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 20,
+    "batch_size": 100
+  },
+  "cal0528": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 20,
+    "batch_size": 100
+  },
+  "cal0529": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 20,
+    "batch_size": 100
+  },
+  "cal0530": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 21,
+    "batch_size": 100
+  },
+  "cal0531": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 21,
+    "batch_size": 100
+  },
+  "cal0532": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 21,
+    "batch_size": 100
+  },
+  "cal0533": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 21,
+    "batch_size": 100
+  },
+  "cal0534": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 21,
+    "batch_size": 100
+  },
+  "cal0535": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 22,
+    "batch_size": 100
+  },
+  "cal0536": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 22,
+    "batch_size": 100
+  },
+  "cal0537": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 22,
+    "batch_size": 100
+  },
+  "cal0538": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 22,
+    "batch_size": 100
+  },
+  "cal0539": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 22,
+    "batch_size": 100
+  },
+  "cal0540": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 23,
+    "batch_size": 100
+  },
+  "cal0541": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 23,
+    "batch_size": 100
+  },
+  "cal0542": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 23,
+    "batch_size": 100
+  },
+  "cal0543": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 23,
+    "batch_size": 100
+  },
+  "cal0544": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 23,
+    "batch_size": 100
+  },
+  "cal0545": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 24,
+    "batch_size": 100
+  },
+  "cal0546": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 24,
+    "batch_size": 100
+  },
+  "cal0547": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 24,
+    "batch_size": 100
+  },
+  "cal0548": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 24,
+    "batch_size": 100
+  },
+  "cal0549": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 24,
+    "batch_size": 100
+  },
+  "cal0550": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 25,
+    "batch_size": 100
+  },
+  "cal0551": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 25,
+    "batch_size": 100
+  },
+  "cal0552": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 25,
+    "batch_size": 100
+  },
+  "cal0553": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 25,
+    "batch_size": 100
+  },
+  "cal0554": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 25,
+    "batch_size": 100
+  },
+  "cal0555": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 26,
+    "batch_size": 100
+  },
+  "cal0556": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 26,
+    "batch_size": 100
+  },
+  "cal0557": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 26,
+    "batch_size": 100
+  },
+  "cal0558": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 26,
+    "batch_size": 100
+  },
+  "cal0559": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 26,
+    "batch_size": 100
+  },
+  "cal0560": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 27,
+    "batch_size": 100
+  },
+  "cal0561": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 27,
+    "batch_size": 100
+  },
+  "cal0562": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 27,
+    "batch_size": 100
+  },
+  "cal0563": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 27,
+    "batch_size": 100
+  },
+  "cal0564": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 27,
+    "batch_size": 100
+  },
+  "cal0565": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 11,
+    "batch_size": 100
+  },
+  "cal0566": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 11,
+    "batch_size": 100
+  },
+  "cal0567": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 11,
+    "batch_size": 100
+  },
+  "cal0568": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 11,
+    "batch_size": 100
+  },
+  "cal0569": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 11,
+    "batch_size": 100
+  },
+  "cal0570": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 8,
+    "batch_size": 100
+  },
+  "cal0571": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 8,
+    "batch_size": 100
+  },
+  "cal0572": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 8,
+    "batch_size": 100
+  },
+  "cal0573": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 8,
+    "batch_size": 100
+  },
+  "cal0574": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 8,
+    "batch_size": 100
+  },
+  "cal0575": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 10,
+    "batch_size": 100
+  },
+  "cal0576": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 10,
+    "batch_size": 100
+  },
+  "cal0577": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 10,
+    "batch_size": 100
+  },
+  "cal0578": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 10,
+    "batch_size": 100
+  },
+  "cal0579": {
+    "group": "calibration",
+    "method": "miqae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 10,
+    "batch_size": 100
+  },
+  "cal0580": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 1000,
+    "D": 1000,
+    "config": 9,
+    "batch_size": 100
+  },
+  "cal0581": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 4000,
+    "D": 4000,
+    "config": 9,
+    "batch_size": 100
+  },
+  "cal0582": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 16000,
+    "D": 16000,
+    "config": 9,
+    "batch_size": 100
+  },
+  "cal0583": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 64000,
+    "D": 64000,
+    "config": 9,
+    "batch_size": 100
+  },
+  "cal0584": {
+    "group": "calibration",
+    "method": "chebae",
+    "Q": 256000,
+    "D": 256000,
+    "config": 9,
+    "batch_size": 100
+  },
+  "cal0585": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 10,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0586": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 40,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0587": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 160,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0588": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 640,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0589": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0590": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 30,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0591": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 120,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0592": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 480,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0593": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0594": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0595": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 100,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0596": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 400,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0597": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0598": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0599": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0600": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 4,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0601": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 14,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0602": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 49,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0603": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 173,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0604": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 616,
+    "config": 7,
+    "batch_size": 100
+  },
+  "cal0605": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 10,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0606": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 40,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0607": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 160,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0608": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 640,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0609": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2560,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0610": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 30,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0611": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 120,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0612": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 480,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0613": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1920,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0614": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 7680,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0615": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 100,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0616": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 400,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0617": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 1600,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0618": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 6400,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0619": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 25600,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0620": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 300,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0621": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 1200,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0622": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 4800,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0623": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 19200,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0624": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 76800,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0625": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 4,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0626": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 14,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0627": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 49,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0628": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 173,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0629": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 616,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0630": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 14,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0631": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 48,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0632": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 165,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0633": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 578,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0634": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 2055,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0635": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 43,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0636": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 144,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0637": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 495,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0638": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 1734,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0639": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 6167,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0640": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 1000,
+    "D": 144,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0641": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 4000,
+    "D": 482,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0642": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 16000,
+    "D": 1652,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0643": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 64000,
+    "D": 5783,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0644": {
+    "group": "calibration",
+    "method": "powerlaw",
+    "Q": 256000,
+    "D": 20557,
+    "config": 0,
+    "batch_size": 100
+  },
+  "cal0645": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 10,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0646": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 40,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0647": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 160,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0648": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 640,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0649": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 2560,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0650": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 30,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0651": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 120,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0652": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 480,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0653": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 1920,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0654": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 7680,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0655": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 100,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0656": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 400,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0657": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 1600,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0658": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 6400,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0659": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 25600,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0660": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 4,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0661": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 14,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0662": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 16000,
+    "D": 49,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0663": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 64000,
+    "D": 173,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0664": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 256000,
+    "D": 616,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0665": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 1000,
+    "D": 43,
+    "config": 12,
+    "batch_size": 100
+  },
+  "cal0666": {
+    "group": "calibration",
+    "method": "mlae",
+    "Q": 4000,
+    "D": 144,
+    "config": 12,
+    "batch_size": 100
+  }
+}
