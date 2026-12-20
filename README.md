@@ -1,7 +1,5 @@
 # Optimal and Practical Amplitude Estimation at Any Depth
 
-Numerical experiments for the paper by **Jona Erle and Bálint Koczor**.
-
 This repository contains the classical simulations, trial data and plotting code for Figures 1–6. The simulations sample the measurement outcomes directly using Pr(+1 | m, λ) = cos²(mλ). No quantum hardware or quantum SDK is needed.
 
 ## Reproduce the paper
